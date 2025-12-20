@@ -1,73 +1,93 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Исследование Космоса</title>
-    <!-- Подключение внешнего файла стилей -->
+    <title>Миссия Орион — Космические исследования</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- Подключение шрифтов Google Fonts: 'Roboto Mono' и 'Orbitron' -->
-    <link href="fonts.googleapis.com" rel="stylesheet">
+    <link href="https://fonts.googleapis.com" rel="stylesheet">
 </head>
-<body>
+        <body class="dark-theme">
+            <header class="header">
+                <div class="container header-flex">
+                    <div class="logo">ORION</div>
+                    <nav>
+                     
+                        <a href="#about">О нас</a>
+                        <a href="#mission">Миссия</a>
+                        <a href="#gallery">Галерея</a>
+                     
+                    </nav>
+                    <div class="header-controls">
+                        <button id="theme-toggle" class="theme-btn">🌓 Сменить тему</button>
+                        <button id="open-modal" class="btn-main">Вступить в ряды</button>
+                    </div>
+                </div>
+            </header>
 
-    <!-- Тута верхня полка сайта -->
-    <header>
-        <div class="container header-content">
-            <h1>Путешествие к Звездам</h1>
-            <nav>
-                <!-- Тута тп на нужную часть сайта -->
-                <a href="#about">О нас</a>
-                <a href="#mission">Миссия</a>
-                <a href="#gallery">Галерея</a>
-                <!-- Тута кнопка -->
-                <a href="#contact" class="btn">Присоединиться</a>
-            </nav>
-        </div>
-    </header>
+            <main class="container">
 
-    <!-- Тута основной тэквст -->
-    <main class="container">
+                <section id="about" class="section">
+                    <h1>Исследуй Неизведанное</h1>
+                    <div class="content-grid">
+                        <div class="text-block">
+                            <p>Проект "Орион" объединяет тысячи энтузиастов и ученых со всего мира. Мы создаем технологии, которые позволят человечеству стать мультипланетарным видом.</p>
+                            <p>Присоединяйтесь к нашему путешествию сквозь пространство и время.</p>
+                        </div>
+                        <div class="image-block">
+                            <img src="https://s0.rbk.ru/v6_top_pics/media/img/6/83/756221265375836.jpg" alt="Фото: Shutterstock">
+                        </div>
+                    </div>
+                </section>
 
-        <section id="about" class="section-block"> <!--Тута даем знать компу что это за секция и привязываем сюда О нас-->
-            <h2>О Проекте "Орион"</h2>
-            <p>Мы — международная инициатива, посвященная расширению границ человеческого исследования. Наша цель — вдохновить следующее поколение ученых и инженеров на изучение неизведанных глубин космоса. Мы верим, что будущее человечества находится среди звезд.</p>
+                <section id="mission" class="section">
+                    <h2>Наши цели</h2>
+                    <div class="features-grid">
+                        <div class="card">
+                            <h3>Колонизация</h3>
+                            <p>Создание устойчивых поселений на Марсе к 2035 году.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Добыча ресурсов</h3>
+                            <p>Разработка полезных ископаемых на астероидах главного пояса.</p>
+                        </div>
+                        <div class="card">
+                            <h3>Наука</h3>
+                            <p>Поиск биологических следов жизни на спутниках Юпитера.</p>
+                        </div>
+                    </div>
+                </section>
 
-            <div class="image-container"> <!-- Тута делаем изображение -->
-                <img src="images.unsplash.com" alt="Изображение космического пейзажа">
-                <p class="caption">Вид на туманность Андромеды.</p>
+                <section id="gallery" class="section">
+                    <h2>Виды Вселенной</h2>
+                    <div class="gallery-grid">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/SDSS_Mrk_501.jpg" alt="Маркарян 501 — Википедия" />
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/57/Messier_90.jpg" alt="Файл:Messier 90.jpg — Википедия" />
+
+                    </div>
+                </section>
+            </main>
+
+            <footer class="footer">
+                <div class="container footer-flex">
+                    <p>&copy; 2025 Межгалактический союз "Орион"</p>
+                    <div class="socials">
+                        <a href="Tama">VK</a>
+                        <a href="Tyta">Telegram</a>
+                    </div>
+                </div>
+            </footer>
+
+            <div id="modal" class="modal-overlay">
+                <div class="modal-content">
+                    <span id="close-modal" class="close-btn">&times;</span>
+                    <h2>Заявка на участие</h2>
+                    <p>Введите ваш email, чтобы получать обновления о запусках:</p>
+                    <input type="email" placeholder="example@space.com" class="modal-input">
+                    <button class="btn-main" onclick="alert('Спасибо! Мы свяжемся с вами.')">Отправить</button>
+                </div>
             </div>
-        </section>
 
-    <section id="mission" class="section-block"> <!--Тута даем знать компу что это за секция и привязываем сюда Миссии-->
-        <h2>Наша Миссия и Технологии</h2>
-        <p>Наша текущая миссия — запуск телескопа нового поколения, способного заглянуть за пределы видимой вселенной. Мы используем передовые материалы и искусственный интеллект для обработки данных.</p>
-        <ul>
-            <li>Разработка новых двигателей.</li>
-            <li>Поиск экзопланет.</li>
-            <li>Изучение черных дыр.</li>
-        </ul>
-    </section>
-
-    <section id="gallery" class="section-block"> <!--Тута даем знать компу что это за секция и привязываем сюда Галерея-->
-        <h2>Галерея Открытий</h2>
-        <div class="gallery-grid">
-            <!-- Тута делаем изображения в ряд -->
-            <img src="images.unsplash.com" alt="Астронавт в открытом космосе">
-            <img src="images.unsplash.com" alt="Планета на закате">
-            <img src="images.unsplash.com" alt="Млечный путь">
-            </div>
-        </section>
-    </main>
-
-    
-    <footer>
-        <!--Тута нижняя полка сайта-->
-        <div class="container footer-content">
-            <p>&copy; 2024 Проект "Орион". Все права защищены.</p>
-            <p id="contact">Свяжитесь с нами: <a href="mailto:info@orion.space">info@orion.space</a></p><!--Тута не работающяя ссылка-->
-        </div>
-    </footer>
-    <!-- Все скатанно у иишки, но я понимаю что здесь происходит и мог бы заменит картинки, поменять шрифт, сделать все по нормальной теме, но мне лень, так что и так сойдет, я и так на это потратил 1.5 часа своей жизни,хоть и с перерывами на поесть и полистать ленту -->
-</body>
+            <script src="script.js"></script>
+        </body>
 </html>
