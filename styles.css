@@ -1,13 +1,36 @@
-﻿body {
-    font-family: 'Roboto Mono', monospace; /*Тута загаловок*/
-    background-color: #000000; /* Тута цвет фона */
-    color: #00ff99; /* Тута цвет текста */
-    margin: 0; /* Тута не делаем отступ */
-    padding: 0; /* Тута так же как с margin, */
-    line-height: 1.6; /* Тута расстояние между строчками */
+:root {
+    --bg-color: #0b0d17;
+    --text-color: #ffffff;
+    --card-bg: #1c1f2b;
 }
 
-.container { /* Тутуа основной текст */
+body.light-mode {
+    --bg-color: #f0f2f5;
+    --text-color: #1a1a1a;
+    --card-bg: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    transition: background-color 0.5s ease, color 0.5s ease;
+    font-family: sans-serif;
+}
+
+.card {
+    background-color: var(--card-bg);
+    padding: 20px;
+    border-radius: 10px;
+    transition: background-color 0.5s ease;
+}
+
+.theme-btn {
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+
+.container { 
     max-width: 1000px;
     margin:  auto;
     padding: 0 20px;
@@ -29,23 +52,23 @@ h1, h2 {
     margin-bottom: 15px;
 }
 
-img { /* Тута настраиваем граници картинки */
+img { 
     max-width: 100%;
     height: auto;
     border-radius: 8px;
 }
 
 
-header { /* Тута отделение основного от не основоного */
+header { 
     background-color: #0a0a0a;
     padding: 20px 0;
     border-bottom: 3px solid #00ff99;
 }
 
 .header-content {
-    display: flex; /* Использование Flexbox */
-    justify-content: space-between; /* Распределение элементов по краям */
-    align-items: center; /* Выравнивание по центру вертикали */
+    display: flex;
+    justify-content: space-between; 
+    align-items: center; 
 }
 
 nav a { 
@@ -53,8 +76,7 @@ nav a {
     font-weight: 700;
 }
 
-/* --- Тута настройка кнопки Кнопки --- */
-.btn { /*  */
+.btn { 
     background-color: #00ff99;
     color: #000000;
     padding: 10px 15px;
@@ -63,17 +85,16 @@ nav a {
     font-weight: bold;
 }
 
-    .btn:hover { /*  */
+    .btn:hover { 
         background-color: #00e688;
         color: #000000;
     }
 
-/* --- Основной Контент (Body) --- */
-main { /*  */
+main { 
     padding: 40px 0;
 }
 
-.section-block { /*  */
+.section-block { 
     margin-bottom: 60px;
     background-color: #0a0a0a;
     padding: 30px;
@@ -82,18 +103,17 @@ main { /*  */
 }
 
 
-ul { /*  */
+ul { 
     margin-left: 20px;
     list-style-type: square;
 }
 
-/* Стили для контейнера изображения */
-.image-container { /*  */
+.image-container { 
     margin-top: 20px;
     text-align: center;
 }
 
-.caption { /*  */
+.caption { 
     font-size: 0.8em;
     color: #777;
     margin-top: 5px;
@@ -102,15 +122,15 @@ ul { /*  */
 
 .gallery-grid { 
     display: grid; 
-    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); /* Тута чтобы картинки сами встали на место */
-    gap: 15px; /* Тута отступы между картинками */
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px; 
     margin-top: 20px;
 }
 
-    .gallery-grid img { /*  */
+    .gallery-grid img { 
         width: 100%;
         height: 200px;
-        object-fit: cover; /* Тута обрезка картинки чтобы она влезла */
+        object-fit: cover; 
         border: 2px solid #00ff99;
     }
 
